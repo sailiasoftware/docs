@@ -21,8 +21,8 @@
             "pages": [
               "index",
               "getting-started/overview",
-              "getting-started/admin-dashboard",
               "getting-started/setup-checklist",
+              "getting-started/admin-dashboard",
               "getting-started/calendar-view",
               "getting-started/system-requirements",
               {
@@ -85,8 +85,8 @@
             "group": "Communications",
             "pages": [
               "customers/notifications",
-              "customers/session-groups",
               "customers/email-templates",
+              "customers/session-groups",
               {
                 "group": "Automated emails",
                 "pages": [
@@ -96,11 +96,18 @@
                 ]
               },
               {
+                "group": "Campaigns",
+                "pages": [
+                  "customers/campaigns",
+                  "customers/campaign-audience-filters",
+                  "customers/campaign-results",
+                  "customers/campaign-examples"
+                ]
+              },
+              {
                 "group": "Marketing",
                 "pages": [
                   "customers/marketing",
-                  "customers/campaigns",
-                  "customers/campaign-examples",
                   "customers/newsletter-forms"
                 ]
               }
@@ -143,6 +150,7 @@
             "group": "Point of sale and products",
             "pages": [
               "point-of-sale/overview",
+              "point-of-sale/setup",
               "point-of-sale/shop-products",
               "point-of-sale/product-variants",
               "point-of-sale/card-readers",
@@ -159,7 +167,7 @@
               "payments/charity-donations",
               "payments/instant-refund-reserve",
               {
-                "group": "Reporting",
+                "group": "Reporting and insights",
                 "pages": [
                   "payments/finance-dashboard",
                   "payments/payouts-dashboard",
