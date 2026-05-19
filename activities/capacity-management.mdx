@@ -1,7 +1,7 @@
 ---
 title: Capacity management
-description: Control how many people can book a session using manual or auto capacity, and prevent overbooking across shared resources.
-keywords: ['capacity', 'overbooking', 'auto capacity', 'manual capacity', 'session limits']
+description: Control session capacity with manual or auto limits, and let admins override capacity to overbook a session when needed.
+keywords: ['capacity', 'overbooking', 'auto capacity', 'manual capacity', 'admin override', 'session limits']
 ---
 
 Capacity controls how many participants can book a session. Sailia gives you two ways to manage it — **manual** for a fixed limit, and **auto** for sessions that share equipment or staff with other sessions.
@@ -30,8 +30,52 @@ However you configure it, Sailia enforces capacity strictly:
 - Partial overbookings are prevented — a basket needing 4 spaces fails cleanly if only 3 remain.
 
 <Note>
-  Staff with the right [permissions](/staff/permissions) can override capacity for admin-created bookings (for example, to squeeze in a regular customer). Online customers can never exceed the limit.
+  Staff with the [Operator Booking](/staff/permissions#operator-booking) permission can override capacity for in-person bookings — see [admin capacity override](#admin-capacity-override) below. Online customers can never exceed the limit.
 </Note>
+
+## Admin capacity override
+
+When you need to squeeze a regular into a full session — a returning customer, a last-minute walk-up, or a school group that asked for one extra spot — staff with the **Operator Booking** [permission](/staff/permissions#operator-booking) can deliberately overbook a manual-capacity session from the admin booking flow.
+
+The override only applies when:
+
+- The booking is created in-person from the [calendar](/getting-started/calendar-view), not online.
+- The staff member has the **Operator Booking** permission.
+- The session uses **manual** capacity. Auto-capacity sessions can't be overridden because they're driven by physical kit limits.
+
+### Trigger the override
+
+<Steps>
+  <Step title="Open the session and start a booking">
+    Open the session popup from the calendar and select **New booking**, as in [book a customer in person](/activities/book-in-person).
+  </Step>
+  <Step title="Add more tickets than the remaining capacity">
+    In the ticket step of the booking wizard, increase the ticket quantity past the remaining spaces. The wizard skips the usual "Capacity limit reached" block and shows an **Admin capacity override** notice instead, listing how many tickets are selected and how many spaces are actually available.
+  </Step>
+  <Step title="Review and confirm on the summary">
+    The summary step repeats the override notice, including how many spaces the session will be overbooked by. Take payment as normal — the booking goes through despite exceeding capacity.
+  </Step>
+</Steps>
+
+### What happens after checkout
+
+- The session is marked as **overbooked** in the admin UI. You'll see a red `Overbooked: <sold>/<capacity>` badge in the session popup, a coloured progress bar on the [what's on calendar](/getting-started/calendar-view), and an overbooked label in the activity and slot overviews.
+- Sailia writes an audit note onto every booking in the overbooked session, recording how many spaces it was overbooked by and how many tickets were sold against the configured capacity. The note is timestamped and attributed to the staff member who took the booking.
+- The next online customer still can't book — capacity remains enforced for everyone except the operator who triggered the override.
+
+### Example audit note
+
+After a successful checkout that pushed a session of six over by two tickets, you'll see a note like this on each affected booking:
+
+```text
+Admin capacity override: booking overbooked by 2 spaces. 8 tickets sold despite a capacity of 6.
+```
+
+Open the booking from the [bookings dashboard](/activities/managing-bookings#bookings-dashboard) to read the note in the booking's notes panel.
+
+<Warning>
+  Overbooking bypasses your normal capacity safeguards. Make sure the session can physically accommodate the extra participants — staffing, kit, and safety ratios — before completing the booking.
+</Warning>
 
 ## Choosing between manual and auto
 
