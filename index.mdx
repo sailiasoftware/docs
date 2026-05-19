@@ -12,11 +12,11 @@ Find guides and references for every part of Sailia — from taking bookings and
   <Card title="Platform overview" icon="compass" href="/getting-started/overview">
     Learn what Sailia does and how the key pieces fit together.
   </Card>
-  <Card title="Admin dashboard" icon="chart-mixed" href="/getting-started/admin-dashboard">
-    Track site traffic, monitor visitor metrics, and follow your setup checklist.
-  </Card>
   <Card title="Quick setup checklist" icon="list-check" href="/getting-started/setup-checklist">
     A step-by-step checklist to get your account ready to take bookings.
+  </Card>
+  <Card title="Admin dashboard" icon="chart-mixed" href="/getting-started/admin-dashboard">
+    Track site traffic, monitor visitor metrics, and follow your setup.
   </Card>
   <Card title="Account settings" icon="gear" href="/getting-started/account-settings">
     Configure your business profile, payments, and integrations.
@@ -27,15 +27,6 @@ Find guides and references for every part of Sailia — from taking bookings and
   <Card title="Embedding your booking page" icon="code" href="/getting-started/embedding">
     Add your booking page to your website using iframes or links.
   </Card>
-  <Card title="Locations" icon="location-dot" href="/getting-started/locations">
-    Set up locations when you operate from more than one site.
-  </Card>
-  <Card title="Security and privacy" icon="shield-halved" href="/getting-started/security">
-    How Sailia protects your data and keeps payments secure.
-  </Card>
-  <Card title="System requirements" icon="desktop" href="/getting-started/system-requirements">
-    Browser compatibility and device support.
-  </Card>
 </Columns>
 
 ## Activities and scheduling
@@ -44,8 +35,31 @@ Find guides and references for every part of Sailia — from taking bookings and
   <Card title="Activities" icon="calendar" href="/activities/activities">
     Create and manage courses, hires, and events that customers can book.
   </Card>
+  <Card title="Courses vs hire" icon="circle-question" href="/activities/courses-vs-hire">
+    Decide which activity type fits each session you run.
+  </Card>
+  <Card title="Set up a course" icon="graduation-cap" href="/activities/course-setup">
+    Build a multi-session course with schedules, pricing, and capacity.
+  </Card>
+  <Card title="Set up a hire" icon="ship" href="/activities/hire-setup">
+    Configure time-based rentals and hire products.
+  </Card>
+  <Card title="Capacity management" icon="people-group" href="/activities/capacity-management">
+    Control how many spots are available across your sessions.
+  </Card>
+  <Card title="Seasonal scheduling" icon="sun" href="/activities/seasonal-scheduling">
+    Manage seasonal availability, holiday closures, and pricing.
+  </Card>
+</Columns>
+
+## Bookings
+
+<Columns cols={2}>
   <Card title="Online bookings" icon="globe" href="/activities/online-bookings">
     Accept and manage customer bookings through your booking page.
+  </Card>
+  <Card title="Book in person" icon="hand-pointer" href="/activities/book-in-person">
+    Take phone, walk-in, and admin-booked reservations from the calendar.
   </Card>
   <Card title="Managing bookings" icon="calendar-check" href="/activities/managing-bookings">
     View, edit, and manage bookings across all sales channels.
@@ -53,34 +67,11 @@ Find guides and references for every part of Sailia — from taking bookings and
   <Card title="Group bookings" icon="users" href="/activities/group-bookings">
     Handle bookings with multiple participants and group organizers.
   </Card>
-  <Card title="Seasonal scheduling" icon="sun" href="/activities/seasonal-scheduling">
-    Manage seasonal availability, holiday closures, and pricing.
-  </Card>
   <Card title="Waitlists" icon="user-plus" href="/activities/waitlists">
     Let customers register interest for fully booked sessions.
   </Card>
-  <Card title="Cancellation policies" icon="shield" href="/activities/cancellation-policies">
-    Set up and communicate your cancellation terms.
-  </Card>
   <Card title="Cancellations and refunds" icon="rotate-left" href="/activities/cancellations-and-refunds">
     Cancel bookings, process refunds, and issue store credit.
-  </Card>
-</Columns>
-
-## Pricing and promotions
-
-<Columns cols={2}>
-  <Card title="Memberships" icon="id-card" href="/pricing/memberships">
-    Offer recurring membership plans with automatic billing.
-  </Card>
-  <Card title="Activity passes" icon="ticket" href="/pricing/activity-passes">
-    Sell prepaid session bundles to your customers.
-  </Card>
-  <Card title="Discount codes" icon="tag" href="/pricing/discount-codes">
-    Create fixed, percentage, and tiered discounts with advanced usage limits.
-  </Card>
-  <Card title="Gift cards" icon="gift" href="/pricing/gift-cards">
-    Sell and redeem stored-value gift cards.
   </Card>
 </Columns>
 
@@ -99,28 +90,102 @@ Find guides and references for every part of Sailia — from taking bookings and
   <Card title="Waivers" icon="file-signature" href="/customers/waivers">
     Collect signed waivers and documents from customers.
   </Card>
-  <Card title="File uploads" icon="upload" href="/customers/file-uploads">
-    Accept profile images and waiver attachments from logged-in users.
-  </Card>
+</Columns>
+
+## Communications
+
+<Columns cols={2}>
   <Card title="Notifications and emails" icon="envelope" href="/customers/notifications">
     Understand the emails Sailia sends and how to customize them.
   </Card>
-  <Card title="Marketing and audience" icon="bullhorn" href="/customers/marketing">
-    Grow your subscriber list and reach customers with campaigns.
+  <Card title="Email templates" icon="file-lines" href="/customers/email-templates">
+    Build reusable saved blocks and templates for your customer comms.
   </Card>
-  <Card title="Newsletter signup forms" icon="newspaper" href="/customers/newsletter-forms">
-    Embed signup forms on your website to grow your subscriber list.
+  <Card title="Booking confirmations" icon="circle-check" href="/customers/booking-confirmation-emails">
+    Personalize the email customers receive after booking.
+  </Card>
+  <Card title="Pre-arrival reminders" icon="clock" href="/customers/pre-arrival-reminders">
+    Automatic emails sent before a course or hire starts.
+  </Card>
+  <Card title="Follow-up emails" icon="envelope-open" href="/customers/follow-up-emails">
+    Trigger emails after a session to gather reviews or upsell.
+  </Card>
+  <Card title="Session groups" icon="layer-group" href="/customers/session-groups">
+    Target automated emails to specific courses or products.
   </Card>
 </Columns>
 
-## Point of sale
+## Marketing and campaigns
+
+<Columns cols={2}>
+  <Card title="Marketing and audience" icon="bullhorn" href="/customers/marketing">
+    Grow your subscriber list and reach customers with campaigns.
+  </Card>
+  <Card title="Campaigns" icon="paper-plane" href="/customers/campaigns">
+    Create and send one-off marketing emails from Sailia.
+  </Card>
+  <Card title="Audience filters" icon="filter" href="/customers/campaign-audience-filters">
+    Target campaigns to the exact audience you want to reach.
+  </Card>
+  <Card title="Campaign examples" icon="lightbulb" href="/customers/campaign-examples">
+    Inspiration for promotions, re-engagement, and seasonal sends.
+  </Card>
+</Columns>
+
+## Memberships
+
+<Columns cols={2}>
+  <Card title="Memberships" icon="id-card" href="/pricing/memberships">
+    Offer recurring membership plans with automatic billing.
+  </Card>
+  <Card title="Memberships vs plans" icon="circle-question" href="/pricing/memberships-vs-plans">
+    Understand the difference between memberships and plans.
+  </Card>
+  <Card title="Membership benefits" icon="star" href="/pricing/membership-benefits">
+    Configure perks, discounts, and access for members.
+  </Card>
+  <Card title="Create a membership" icon="plus" href="/pricing/create-membership">
+    Build a new membership with pricing, benefits, and add-ons.
+  </Card>
+  <Card title="Manage subscriptions" icon="gear" href="/pricing/manage-subscription">
+    View, pause, and update individual member subscriptions.
+  </Card>
+  <Card title="Migrate existing members" icon="arrows-rotate" href="/pricing/membership-migration">
+    Move your existing members onto Sailia in bulk.
+  </Card>
+</Columns>
+
+## Pricing and promotions
+
+<Columns cols={2}>
+  <Card title="Activity passes" icon="ticket" href="/pricing/activity-passes">
+    Sell prepaid session bundles to your customers.
+  </Card>
+  <Card title="Discount codes" icon="tag" href="/pricing/discount-codes">
+    Create fixed, percentage, and tiered discounts with advanced limits.
+  </Card>
+  <Card title="Gift cards" icon="gift" href="/pricing/gift-cards">
+    Sell and redeem stored-value gift cards.
+  </Card>
+  <Card title="Upsells" icon="cart-plus" href="/activities/upsells">
+    Add-on suggestions at checkout to grow average order value.
+  </Card>
+</Columns>
+
+## Point of sale and products
 
 <Columns cols={2}>
   <Card title="Point of sale" icon="cash-register" href="/point-of-sale/overview">
     Process walk-in bookings and in-person sales.
   </Card>
+  <Card title="Set up the POS" icon="screwdriver-wrench" href="/point-of-sale/setup">
+    Configure your till, payment methods, and printer.
+  </Card>
   <Card title="Shop products" icon="bag-shopping" href="/point-of-sale/shop-products">
     Sell physical and digital products online and in-store.
+  </Card>
+  <Card title="Product variants" icon="boxes-stacked" href="/point-of-sale/product-variants">
+    Configure sizes, colors, and other product options.
   </Card>
   <Card title="Card readers" icon="credit-card" href="/point-of-sale/card-readers">
     Connect a Stripe card reader for in-person card payments.
@@ -130,7 +195,7 @@ Find guides and references for every part of Sailia — from taking bookings and
   </Card>
 </Columns>
 
-## Payments and billing
+## Payments and finance
 
 <Columns cols={2}>
   <Card title="Payments and Stripe" icon="credit-card" href="/payments/stripe">
@@ -145,8 +210,28 @@ Find guides and references for every part of Sailia — from taking bookings and
   <Card title="Donations" icon="heart" href="/payments/donations">
     Accept charity donations at checkout with optional Gift Aid support.
   </Card>
-  <Card title="Financial reporting" icon="chart-line" href="/payments/reporting">
+  <Card title="Instant refund reserve" icon="piggy-bank" href="/payments/instant-refund-reserve">
+    How Sailia keeps refund liquidity available in your Stripe balance.
+  </Card>
+</Columns>
+
+## Reporting and analytics
+
+<Columns cols={2}>
+  <Card title="Finance dashboard" icon="chart-line" href="/payments/finance-dashboard">
+    Daily revenue, refunds, and booking volume at a glance.
+  </Card>
+  <Card title="Payouts dashboard" icon="building-columns" href="/payments/payouts-dashboard">
+    Understand each payout, the baskets it covers, and any held reserve.
+  </Card>
+  <Card title="Financial reporting" icon="chart-pie" href="/payments/reporting">
     View payment data, export records, and monitor business performance.
+  </Card>
+  <Card title="Booking tracking" icon="chart-bar" href="/integrations/booking-tracking">
+    Send booking events to Google Tag Manager, GA4, or PostHog.
+  </Card>
+  <Card title="Analytics setup" icon="signal" href="/integrations/analytics-setup">
+    Connect your analytics tools to your Sailia booking page.
   </Card>
 </Columns>
 
@@ -156,14 +241,17 @@ Find guides and references for every part of Sailia — from taking bookings and
   <Card title="Staff management" icon="user-gear" href="/staff/management">
     Add staff, assign them to activities, and manage pay rates.
   </Card>
-  <Card title="Permissions reference" icon="lock" href="/staff/permissions">
-    Understand what each staff permission controls.
+  <Card title="Staff availability" icon="calendar-xmark" href="/staff/availability">
+    Manage time-off requests and staff scheduling.
+  </Card>
+  <Card title="Permissions" icon="lock" href="/staff/permissions">
+    Understand what each staff permission and group controls.
+  </Card>
+  <Card title="Qualifications" icon="certificate" href="/staff/qualifications">
+    Track and record qualifications, certificates, and renewals.
   </Card>
   <Card title="Auto daily timesheets" icon="clock" href="/staff/auto-timesheets">
     Automatically generate timesheet entries from scheduled bookings.
-  </Card>
-  <Card title="Staff availability" icon="calendar-xmark" href="/staff/availability">
-    Manage time-off requests and staff scheduling.
   </Card>
   <Card title="Timesheet invoices" icon="file-invoice" href="/staff/timesheet-invoices">
     Submit and manage staff timesheet invoices for payment.
@@ -179,14 +267,11 @@ Find guides and references for every part of Sailia — from taking bookings and
   <Card title="Workflow triggers" icon="list" href="/integrations/workflow-triggers">
     Complete reference of all available workflow triggers.
   </Card>
-  <Card title="Booking tracking" icon="chart-bar" href="/integrations/booking-tracking">
-    Track booking events with Google Tag Manager or PostHog.
-  </Card>
   <Card title="Xero accounting sync" icon="arrows-rotate" href="/integrations/accounting-sync">
     Sync payouts to Xero as categorized, reconciled invoices.
   </Card>
-  <Card title="Adventuro" icon="mountain" href="/integrations/adventuro">
-    List your activities on the Adventuro marketplace.
+  <Card title="OTAs overview" icon="cube" href="/integrations/ota-overview">
+    Connect Sailia to Adventuro, Viator, GetYourGuide, and more.
   </Card>
 </Columns>
 
@@ -194,7 +279,7 @@ Find guides and references for every part of Sailia — from taking bookings and
 
 <Columns cols={2}>
   <Card title="Common tasks" icon="list-check" href="/help/common-tasks">
-    Quick reference for everyday tasks like bookings, refunds, and staff management.
+    Quick reference for everyday tasks like bookings, refunds, and staff.
   </Card>
   <Card title="Customer booking guide" icon="book-open" href="/help/customer-guide">
     A guide for your customers on how to book and manage their account.

@@ -42,6 +42,13 @@
                   "getting-started/booking-page",
                   "getting-started/embedding"
                 ]
+              },
+              {
+                "group": "Account management",
+                "pages": [
+                  "getting-started/security",
+                  "getting-started/data-management"
+                ]
               }
             ]
           },
@@ -85,8 +92,13 @@
             "group": "Communications",
             "pages": [
               "customers/notifications",
-              "customers/email-templates",
-              "customers/session-groups",
+              {
+                "group": "Email templates",
+                "pages": [
+                  "customers/email-templates",
+                  "customers/session-groups"
+                ]
+              },
               {
                 "group": "Automated emails",
                 "pages": [
@@ -94,7 +106,14 @@
                   "customers/pre-arrival-reminders",
                   "customers/follow-up-emails"
                 ]
-              },
+              }
+            ]
+          },
+          {
+            "group": "Marketing and campaigns",
+            "pages": [
+              "customers/marketing",
+              "customers/newsletter-forms",
               {
                 "group": "Campaigns",
                 "pages": [
@@ -103,35 +122,29 @@
                   "customers/campaign-results",
                   "customers/campaign-examples"
                 ]
-              },
-              {
-                "group": "Marketing",
-                "pages": [
-                  "customers/marketing",
-                  "customers/newsletter-forms"
-                ]
               }
+            ]
+          },
+          {
+            "group": "Memberships",
+            "pages": [
+              "pricing/memberships",
+              "pricing/memberships-vs-plans",
+              "pricing/membership-dashboard",
+              "pricing/membership-benefits",
+              "pricing/membership-addons",
+              "pricing/create-membership",
+              "pricing/create-plan",
+              "pricing/manage-subscription",
+              "pricing/membership-notifications",
+              "pricing/membership-migration"
             ]
           },
           {
             "group": "Pricing and promotions",
             "pages": [
-              {
-                "group": "Memberships",
-                "pages": [
-                  "pricing/memberships",
-                  "pricing/memberships-vs-plans",
-                  "pricing/membership-dashboard",
-                  "pricing/membership-benefits",
-                  "pricing/membership-addons",
-                  "pricing/create-membership",
-                  "pricing/create-plan",
-                  "pricing/manage-subscription",
-                  "pricing/membership-notifications",
-                  "pricing/membership-migration"
-                ]
-              },
               "pricing/activity-passes",
+              "pricing/gift-cards",
               {
                 "group": "Discount codes",
                 "pages": [
@@ -142,8 +155,7 @@
                   "pricing/discount-per-item",
                   "pricing/discount-code-examples"
                 ]
-              },
-              "pricing/gift-cards"
+              }
             ]
           },
           {
@@ -165,23 +177,30 @@
               "payments/taxes",
               "payments/donations",
               "payments/charity-donations",
-              "payments/instant-refund-reserve",
-              {
-                "group": "Reporting and insights",
-                "pages": [
-                  "payments/finance-dashboard",
-                  "payments/payouts-dashboard",
-                  "payments/reporting"
-                ]
-              }
+              "payments/instant-refund-reserve"
+            ]
+          },
+          {
+            "group": "Reporting and analytics",
+            "pages": [
+              "payments/finance-dashboard",
+              "payments/payouts-dashboard",
+              "payments/reporting",
+              "integrations/booking-tracking",
+              "integrations/analytics-setup"
             ]
           },
           {
             "group": "Staff and operations",
             "pages": [
               "staff/management",
-              "staff/permissions",
               "staff/availability",
+              {
+                "group": "Permissions",
+                "pages": [
+                  "staff/permissions"
+                ]
+              },
               {
                 "group": "Qualifications",
                 "pages": [
@@ -203,8 +222,6 @@
             "pages": [
               "integrations/workflows",
               "integrations/workflow-triggers",
-              "integrations/booking-tracking",
-              "integrations/analytics-setup",
               "integrations/accounting-sync",
               {
                 "group": "OTAs",
@@ -218,13 +235,6 @@
                   "integrations/klook"
                 ]
               }
-            ]
-          },
-          {
-            "group": "Account management",
-            "pages": [
-              "getting-started/security",
-              "getting-started/data-management"
             ]
           },
           {
