@@ -25,35 +25,33 @@
               "getting-started/admin-dashboard",
               "getting-started/calendar-view",
               "getting-started/system-requirements",
-              {
-                "group": "Account setup",
-                "pages": [
-                  "getting-started/account-settings",
-                  "getting-started/branding",
-                  "getting-started/terms-and-conditions",
-                  "getting-started/uploading-images",
-                  "getting-started/locations",
-                  "getting-started/billing"
-                ]
-              },
-              {
-                "group": "Your booking page",
-                "pages": [
-                  "getting-started/booking-page",
-                  "getting-started/embedding"
-                ]
-              },
-              {
-                "group": "Account management",
-                "pages": [
-                  "getting-started/security",
-                  "getting-started/data-management"
-                ]
-              }
+              "getting-started/glossary"
             ]
           },
           {
-            "group": "Activities and scheduling",
+            "group": "Account setup",
+            "pages": [
+              "getting-started/account-settings",
+              "getting-started/branding",
+              "getting-started/terms-and-conditions",
+              "getting-started/uploading-images",
+              "getting-started/locations",
+              "getting-started/billing",
+              "getting-started/security",
+              "getting-started/data-management"
+            ]
+          },
+          {
+            "group": "Your booking page",
+            "pages": [
+              "getting-started/booking-page",
+              "getting-started/embedding",
+              "integrations/analytics-setup",
+              "integrations/booking-tracking"
+            ]
+          },
+          {
+            "group": "Activities and products",
             "pages": [
               "activities/activities",
               "activities/courses-vs-hire",
@@ -130,11 +128,11 @@
             "pages": [
               "pricing/memberships",
               "pricing/memberships-vs-plans",
-              "pricing/membership-dashboard",
               "pricing/membership-benefits",
               "pricing/membership-addons",
               "pricing/create-membership",
               "pricing/create-plan",
+              "pricing/membership-dashboard",
               "pricing/manage-subscription",
               "pricing/membership-notifications",
               "pricing/membership-migration"
@@ -159,14 +157,14 @@
             ]
           },
           {
-            "group": "Point of sale and products",
+            "group": "Point of sale and shop",
             "pages": [
               "point-of-sale/overview",
               "point-of-sale/setup",
               "point-of-sale/shop-products",
               "point-of-sale/product-variants",
-              "point-of-sale/card-readers",
-              "point-of-sale/custom-pricing"
+              "point-of-sale/custom-pricing",
+              "point-of-sale/card-readers"
             ]
           },
           {
@@ -185,9 +183,7 @@
             "pages": [
               "payments/finance-dashboard",
               "payments/payouts-dashboard",
-              "payments/reporting",
-              "integrations/booking-tracking",
-              "integrations/analytics-setup"
+              "payments/reporting"
             ]
           },
           {
@@ -218,7 +214,7 @@
             ]
           },
           {
-            "group": "Integrations",
+            "group": "Integrations and automation",
             "pages": [
               "integrations/workflows",
               "integrations/workflow-triggers",
@@ -244,7 +240,6 @@
               "help/customer-guide",
               "help/faq",
               "help/troubleshooting",
-              "getting-started/glossary",
               "help/contact"
             ]
           }
