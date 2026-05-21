@@ -17,7 +17,7 @@
         "tab": "Guides",
         "groups": [
           {
-            "group": "Getting started",
+            "group": "Get started",
             "pages": [
               "index",
               "getting-started/overview",
@@ -29,12 +29,12 @@
             ]
           },
           {
-            "group": "Account setup",
+            "group": "Set up your account",
             "pages": [
               "getting-started/account-settings",
               "getting-started/branding",
-              "getting-started/terms-and-conditions",
               "getting-started/uploading-images",
+              "getting-started/terms-and-conditions",
               "getting-started/locations",
               "getting-started/billing",
               "getting-started/security",
@@ -51,7 +51,7 @@
             ]
           },
           {
-            "group": "Activities and products",
+            "group": "Build what you sell",
             "pages": [
               "activities/activities",
               "activities/courses-vs-hire",
@@ -65,7 +65,7 @@
             ]
           },
           {
-            "group": "Bookings",
+            "group": "Take bookings",
             "pages": [
               "activities/online-bookings",
               "activities/book-in-person",
@@ -87,24 +87,14 @@
             ]
           },
           {
-            "group": "Communications",
+            "group": "Automated emails",
             "pages": [
               "customers/notifications",
-              {
-                "group": "Email templates",
-                "pages": [
-                  "customers/email-templates",
-                  "customers/session-groups"
-                ]
-              },
-              {
-                "group": "Automated emails",
-                "pages": [
-                  "customers/booking-confirmation-emails",
-                  "customers/pre-arrival-reminders",
-                  "customers/follow-up-emails"
-                ]
-              }
+              "customers/email-templates",
+              "customers/session-groups",
+              "customers/booking-confirmation-emails",
+              "customers/pre-arrival-reminders",
+              "customers/follow-up-emails"
             ]
           },
           {
@@ -112,15 +102,10 @@
             "pages": [
               "customers/marketing",
               "customers/newsletter-forms",
-              {
-                "group": "Campaigns",
-                "pages": [
-                  "customers/campaigns",
-                  "customers/campaign-audience-filters",
-                  "customers/campaign-results",
-                  "customers/campaign-examples"
-                ]
-              }
+              "customers/campaigns",
+              "customers/campaign-audience-filters",
+              "customers/campaign-results",
+              "customers/campaign-examples"
             ]
           },
           {
@@ -132,8 +117,8 @@
               "pricing/membership-addons",
               "pricing/create-membership",
               "pricing/create-plan",
-              "pricing/membership-dashboard",
               "pricing/manage-subscription",
+              "pricing/membership-dashboard",
               "pricing/membership-notifications",
               "pricing/membership-migration"
             ]
@@ -173,9 +158,9 @@
               "payments/stripe",
               "payments/instalments",
               "payments/taxes",
+              "payments/instant-refund-reserve",
               "payments/donations",
-              "payments/charity-donations",
-              "payments/instant-refund-reserve"
+              "payments/charity-donations"
             ]
           },
           {
@@ -191,12 +176,7 @@
             "pages": [
               "staff/management",
               "staff/availability",
-              {
-                "group": "Permissions",
-                "pages": [
-                  "staff/permissions"
-                ]
-              },
+              "staff/permissions",
               {
                 "group": "Qualifications",
                 "pages": [
