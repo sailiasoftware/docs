@@ -30,7 +30,7 @@ Each campaign has four parts:
     Go to **Communications → Campaigns** and click **New campaign**. Give it an internal name and a subject line. Add preview text if you want extra context to appear in the inbox preview.
   </Step>
   <Step title="Build the email">
-    In **Compose**, drag in blocks for text, images, buttons, or saved blocks. Click **Save** when you're done — if you leave the editor without saving, your changes are lost.
+    In **Compose**, drag in blocks for text, images, buttons, or saved blocks. Your work is autosaved as you go (see [Autosave](#autosave)), but you can still click **Save** to capture changes immediately.
   </Step>
   <Step title="Choose the audience">
     Open **Audience**, add filters (see below), and preview the count before continuing. Filters can be combined with **All conditions** (every rule must match) or **Any condition** (at least one).
@@ -109,6 +109,26 @@ This is useful for staying within plan limits, reconciling marketing volume agai
 - **Draft campaigns** can be edited or deleted at any time.
 - **Scheduled campaigns** can be cancelled back to draft before the send time.
 - **Sent campaigns** can't be edited — results are read-only.
+
+## Autosave
+
+The campaign builder autosaves your work so you don't lose progress if you navigate away, refresh, or close the tab by mistake.
+
+| When it saves | What happens |
+| --- | --- |
+| **Every 10 seconds** | While you're editing the **Compose** step, changes are quietly saved in the background. No notification appears. |
+| **When you switch steps** | Moving between **Basic info**, **Compose**, **Audience**, and **Send** triggers a background save of the step you're leaving. |
+| **When you click Save** | A full save runs and a **Campaign saved** confirmation appears. |
+| **When you close the builder** | Outstanding changes are saved before the builder closes. |
+
+A few things to know:
+
+- Autosave only runs on **draft** campaigns. Scheduled, sent, and read-only campaigns are never modified by autosave.
+- Autosave skips runs when nothing has changed since the last save, so it won't churn your campaign history.
+- If the email content can't be parsed (for example, after a browser issue), autosave falls back to your last good snapshot rather than overwriting it with a broken version.
+- The polling stops as soon as you close the builder, so it won't keep running in the background.
+
+You'll still see the **Campaign saved** toast for explicit saves — only the silent background saves are suppressed.
 
 ## Tips
 
