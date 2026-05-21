@@ -1,100 +1,131 @@
 ---
 title: Permissions reference
-description: A complete guide to staff permissions and what each permission level controls.
-keywords: ['permissions', 'staff permissions', 'roles', 'access control', 'admin', 'operator']
+description: A complete guide to Sailia permission groups, custom roles, and the View As preview.
+keywords: ['permissions', 'staff permissions', 'roles', 'permission groups', 'access control', 'admin', 'operator', 'view as']
 ---
 
-Sailia uses a permission-based system to control what each staff member can see and do. Permissions are assigned per user in the [staff management](/staff/management) settings.
+Permissions control what each person can see and do in Sailia. Every user has a single **permission group** assigned to them. You can use the three built-in roles or build your own custom roles by toggling on any combination of the groups below.
 
-## Available permissions
+## Built-in roles
 
-| Permission | What it controls |
+| Role | Who it's for |
 | --- | --- |
-| **What's On** | View the schedule and booking details for assigned activities |
-| **Financial Dashboard** | Access payouts, revenue reports, transaction exports, and manage [discount codes](/pricing/discount-codes), [instalment plans](/payments/instalments), and receipts |
-| **POS** | Access the [point of sale](/point-of-sale/overview) to process sales, manage till shifts, and handle walk-in bookings |
-| **Communications** | Access [automated workflows](/integrations/workflows), audience management, and send marketing communications |
-| **Manage Staff** | Add and edit staff profiles, set pay rates, and assign permissions to other team members |
-| **Manage POS** | Create and configure POS terminals, duplicate grid layouts between terminals |
-| **Operator Booking** | Process bookings and payments on behalf of customers, including [MOTO payments](/payments/stripe#phone-and-mail-order-payments) |
-| **View Other Users** | View customer profiles, booking history, and the [Notes tab](/customers/overview#notes) on customer accounts |
+| **Admin** | Full access to everything |
+| **Operator** | Front-of-house staff taking bookings and payments |
+| **Client** | Customers — booking site and their own profile only |
 
-## Permission details
-
-### What's On
-
-Staff with this permission can see the daily and weekly schedule for activities they are assigned to. They can view booking details, attendee lists, and session information but cannot make financial changes.
-
-**Best for:** Instructors, guides, and session leaders who need to see who is coming to their sessions.
-
-### Financial Dashboard
-
-This permission gives access to the financial side of Sailia — payouts, revenue reports, and transaction exports. It also grants the ability to create and manage [discount codes](/pricing/discount-codes).
-
-**Best for:** Business owners, accountants, and finance managers.
-
-<Warning>
-  The Financial Dashboard permission grants access to sensitive financial data including revenue, payouts, and individual transaction details. Only assign this to trusted team members.
-</Warning>
-
-### POS
-
-Staff with POS access can process in-person sales, apply discount codes, redeem gift cards, and manage till shifts. They can take card and cash payments but cannot create new POS terminals (that requires **Manage POS**).
-
-**Best for:** Front desk staff, receptionists, and anyone handling walk-in sales.
-
-### Communications
-
-This permission covers marketing and customer communication tools — automated workflows, audience management, and the newsletter forms. Staff can create and edit workflows, view the subscriber list, and send campaigns.
-
-**Best for:** Marketing managers and customer service leads.
-
-### Manage Staff
-
-Allows adding new staff members, editing profiles, setting pay rates, and assigning permissions. This is an administrative permission that should be restricted to managers.
-
-**Best for:** Business owners and HR managers.
-
-### Operator Booking
-
-Enables staff to process bookings on behalf of customers, including taking card details over the phone with [MOTO payments](/payments/stripe#phone-and-mail-order-payments). MOTO transactions skip 3D Secure authentication since the customer is not present.
-
-**Best for:** Phone booking operators and customer service staff.
-
-### View Other Users
-
-Grants access to customer profiles beyond what is visible in the schedule. Staff can see booking history, membership status, waiver completion, and internal notes on the customer's **Notes** tab.
-
-**Best for:** Customer support staff and managers who need full visibility into customer records.
-
-## Assigning permissions
+## Creating a custom role
 
 <Steps>
-  <Step title="Open staff management">
-    Navigate to **Settings** > **Staff** and select the staff member.
+  <Step title="Open the Permissions tab">
+    Go to **Staff** > **Permissions** and select **Create new group**.
   </Step>
-  <Step title="Edit permissions">
-    Toggle each permission on or off based on the staff member's role.
+  <Step title="Name the role">
+    Pick a clear name — what the role is for, not who has it (`Receptionist`, not `Sarah`).
   </Step>
-  <Step title="Save">
-    Save the changes. The updated permissions take effect immediately.
+  <Step title="Toggle on permission groups">
+    Switch on the groups you want this role to have. See the [reference below](#permission-groups) for what each group does.
+  </Step>
+  <Step title="Assign the role">
+    Open a staff member from the **Staff** list, change their **Permission** dropdown to the new role, and save.
   </Step>
 </Steps>
 
+Changes to a permission group apply instantly to everyone assigned to it.
+
 <Note>
-  Admin users (the account owner) have all permissions by default and cannot have individual permissions removed.
+  Only users with the **Can edit permissions** option can create, edit, or assign roles, or use the View As preview.
 </Note>
 
-## Common permission combinations
+## View As
 
-| Role | Recommended permissions |
+Before assigning a custom role, preview exactly what it can see:
+
+1. Go to **Staff** > **Permissions** and select the group.
+2. Select **View as this group**.
+3. Sailia switches your session into that role's view.
+4. Select **Exit preview** when you're done.
+
+Use this to confirm a role gives access to the right screens before handing it to a team member.
+
+## Permission groups
+
+These are the toggles that make up a role. Combine as many as you need.
+
+### Main areas
+
+| Group | What it gives access to |
 | --- | --- |
-| **Business owner** | All permissions |
-| **Manager** | What's On, Financial Dashboard, POS, Communications, Manage Staff, View Other Users |
-| **Instructor / guide** | What's On |
-| **Front desk staff** | What's On, POS, Operator Booking, View Other Users |
+| **Admin Dashboard** | The main admin home screen. View today's activity at a glance, manage outstanding invoices, and track onboarding progress. |
+| **What's On** | The day-to-day booking calendar. See what's happening, who's booked in, and what's coming up. Use the [sub-permissions](#whats-on-sub-permissions) below to control exactly what they can do within it. |
+| **Product Dashboard** | Everything you sell. Create and edit session and hire templates, set up add-ons, manage shop products and stock levels, build [instalment plans](/payments/instalments), and configure refund policies. |
+| **Financial Dashboard** | Your financial data. View payouts, look up receipts, manage gift cards, set pricing tiers, run exports, and view analytics. Give this to anyone responsible for accounts or reporting. |
+| **Communications Dashboard** | All outbound communications. Build [email templates](/customers/email-templates), set up [automated workflows](/integrations/workflows), browse sent email history, and create and send marketing [campaigns](/customers/campaigns). |
+| **Staff Dashboard** | Staff management. View the staff list, manage [timesheets](/staff/auto-timesheets) and pay rates, set pay tiers, view invoices, and see who is currently checked in. |
+| **Client Dashboard** | Client profiles. Look up any client, view their booking history, write progression or coaching notes, and archive accounts. |
+| **Memberships Dashboard** | [Memberships](/pricing/memberships). Create and manage plans, view and manage individual members, handle billing issues, and view membership stats. |
+| **Waiver Dashboard** | [Waivers](/customers/waivers). Build waiver templates, link them to sessions, view all completed responses, void completions, and export waiver data. |
+| **Theory Dashboard** | Theory content. Create theory areas, assign them to clients, and track each client's progress. |
+| **Location Dashboard** | [Locations](/getting-started/locations) and equipment. Add, edit, and delete locations, manage kit inventory and quantities, and register [card readers](/point-of-sale/card-readers). |
+| **Settings Dashboard** | Account-wide settings. Update business details and branding, manage payment settings, configure integrations like [Xero](/integrations/accounting-sync), and manage your subscription. Give only to people who need to change how the account is configured. |
+| **Discount Codes** | [Discount codes](/pricing/discount-codes). Create codes, set discount types and limits, link codes to sessions, toggle them on or off, and view redemption history. |
+| **Operator Booking** | The [point of sale](/point-of-sale/overview) terminal. Search for clients, book them onto sessions, take card or cash payments, send payment links by email, and handle multi-booking tickets. For anyone working at a front desk. |
+| **Point of Sale Management** | POS setup and till management. Create and configure terminals, open and close till shifts, and view shift summaries and transaction breakdowns. For supervisors responsible for end-of-day reconciliation. |
+| **My Rota** | Personal rota only. See their own upcoming sessions, access the session console, and check in. The minimum you'd give to any member of teaching staff. |
+
+<Warning>
+  **Financial Dashboard** and **Settings Dashboard** are the two most sensitive permissions. Both expose revenue, payouts, and account-wide configuration. Only give them to trusted team members.
+</Warning>
+
+### What's On sub-permissions
+
+Once you've turned on **What's On**, use these toggles to control exactly what someone can do in the calendar.
+
+| Sub-permission | What it does |
+| --- | --- |
+| **What's On Staff View** | See which staff members are assigned to each session. Without this, they see bookings but not who is running them. |
+| **View all calendar items** | See every booking on the calendar, not just their own. Turn off for junior staff who only need to see their personal schedule. |
+| **Add availability and unavailability** | Submit and remove their own leave requests and mark themselves as unavailable on certain dates. |
+| **Manage Leave Requests** | See all staff leave requests and approve or deny them. For managers responsible for the rota. |
+| **Reschedule Bookings** | Move a booking to a different date or time. |
+| **Can edit course/hire** | Make changes to existing bookings — time, capacity, location, assigned kit, assigned instructor. |
+| **Can create course** | Create new course bookings on the calendar from scratch. |
+| **Can create hire** | Create new hire bookings on the calendar from scratch. |
+| **Can create event** | Create new events on the calendar from scratch. |
+| **Can use multiselect** | Select multiple bookings at once and perform bulk actions on them. |
+| **Can edit kit quantity** | Change how much kit is allocated to a specific booking. |
+| **Limit participant data to 1 week** | Restricts participant details to bookings in the next 7 days only. For junior staff who don't need to see far ahead. |
+| **Can manually add timesheet items** | Log hours for staff members directly from the calendar. |
+| **Can edit timesheet item** | Edit or delete existing timesheet entries. |
+| **Can view and edit waitlist** | See who is on the [waitlist](/activities/waitlists) for a booking and remove people from it. |
+| **Can create and delete calendar and register notes** | Add and delete internal notes on bookings and registers. |
+| **View register overview** | Open the register overview panel to see a summary of who is booked in. |
+| **Can complete register** | Mark attendance — tick off who turned up to a session. |
+| **Can create, edit or delete shared views** | Create and manage calendar views that are visible to the whole team. |
+| **View client waivers from course overview** | See which clients have or haven't completed their [waiver](/customers/waivers), directly from the booking popup. |
+| **Can complete client waivers** | Complete a waiver on behalf of a client (for example, at check-in), or void a previously completed one. |
+
+### Other permissions
+
+| Group | What it does |
+| --- | --- |
+| **Edit client details** | Edit a client's personal information — name, date of birth, contact details, emergency contacts — from their profile. |
+| **Can edit permissions** | Access the Permissions tab, create and edit custom roles, and change which role is assigned to any staff member. Only give this to people you trust to manage team access. |
+
+## Common role combinations
+
+These are good starting points — clone them and adjust as needed.
+
+| Role | Recommended groups |
+| --- | --- |
+| **Business owner** | All groups |
+| **Manager** | Admin Dashboard, What's On (all sub-permissions), Product Dashboard, Financial Dashboard, Communications Dashboard, Staff Dashboard, Client Dashboard, Memberships Dashboard, Location Dashboard, Discount Codes, Operator Booking, Point of Sale Management |
+| **Front desk / receptionist** | What's On (view, reschedule, register, waitlist), Client Dashboard, Operator Booking, Edit client details |
+| **Instructor / guide** | My Rota, What's On Staff View, Can complete register, View client waivers from course overview |
+| **Senior instructor** | My Rota, What's On (limited sub-permissions), Can edit course/hire, Can complete client waivers |
 | **Accountant** | Financial Dashboard |
-| **Marketing lead** | Communications, View Other Users |
+| **Marketing lead** | Communications Dashboard, Client Dashboard, Discount Codes |
+| **Waiver / safety lead** | Waiver Dashboard, What's On (view + waiver sub-permissions) |
 
 ## Related guides
 
@@ -102,7 +133,13 @@ Grants access to customer profiles beyond what is visible in the schedule. Staff
   <Card title="Staff management" icon="users-gear" href="/staff/management">
     Add staff members and assign them to activities.
   </Card>
+  <Card title="Staff availability" icon="calendar-check" href="/staff/availability">
+    Set working hours, leave, and unavailability.
+  </Card>
   <Card title="Point of sale" icon="cash-register" href="/point-of-sale/overview">
-    Staff POS access and terminal management.
+    Configure POS access and terminal management.
+  </Card>
+  <Card title="Auto timesheets" icon="clock" href="/staff/auto-timesheets">
+    How timesheets and pay tiers tie into permissions.
   </Card>
 </Columns>
