@@ -22,10 +22,8 @@
               "index",
               "getting-started/overview",
               "getting-started/setup-checklist",
-              "getting-started/admin-dashboard",
-              "getting-started/calendar-view",
-              "getting-started/system-requirements",
-              "getting-started/glossary"
+              "getting-started/glossary",
+              "getting-started/system-requirements"
             ]
           },
           {
@@ -48,6 +46,14 @@
               "getting-started/embedding",
               "integrations/analytics-setup",
               "integrations/booking-tracking"
+            ]
+          },
+          {
+            "group": "Day-to-day with Sailia",
+            "pages": [
+              "getting-started/admin-dashboard",
+              "getting-started/calendar-view",
+              "help/common-tasks"
             ]
           },
           {
@@ -153,7 +159,7 @@
             ]
           },
           {
-            "group": "Payments and finance",
+            "group": "Payments",
             "pages": [
               "payments/stripe",
               "payments/instalments",
@@ -194,7 +200,7 @@
             ]
           },
           {
-            "group": "Integrations and automation",
+            "group": "Automation and integrations",
             "pages": [
               "integrations/workflows",
               "integrations/workflow-triggers",
@@ -216,7 +222,6 @@
           {
             "group": "Help and support",
             "pages": [
-              "help/common-tasks",
               "help/customer-guide",
               "help/faq",
               "help/troubleshooting",
