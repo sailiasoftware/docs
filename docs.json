@@ -27,7 +27,7 @@
             ]
           },
           {
-            "group": "Set up your account",
+            "group": "Onboarding and setup",
             "pages": [
               "getting-started/account-settings",
               "getting-started/branding",
@@ -57,7 +57,7 @@
             ]
           },
           {
-            "group": "Build what you sell",
+            "group": "Products",
             "pages": [
               "activities/activities",
               "activities/courses-vs-hire",
@@ -71,7 +71,7 @@
             ]
           },
           {
-            "group": "Take bookings",
+            "group": "Booking and client management",
             "pages": [
               "activities/online-bookings",
               "activities/book-in-person",
@@ -93,25 +93,30 @@
             ]
           },
           {
-            "group": "Automated emails",
+            "group": "Communications",
             "pages": [
-              "customers/notifications",
-              "customers/email-templates",
-              "customers/session-groups",
-              "customers/booking-confirmation-emails",
-              "customers/pre-arrival-reminders",
-              "customers/follow-up-emails"
-            ]
-          },
-          {
-            "group": "Marketing and campaigns",
-            "pages": [
-              "customers/marketing",
-              "customers/newsletter-forms",
-              "customers/campaigns",
-              "customers/campaign-audience-filters",
-              "customers/campaign-results",
-              "customers/campaign-examples"
+              {
+                "group": "Automated emails",
+                "pages": [
+                  "customers/notifications",
+                  "customers/email-templates",
+                  "customers/booking-confirmation-emails",
+                  "customers/pre-arrival-reminders",
+                  "customers/follow-up-emails",
+                  "customers/session-groups"
+                ]
+              },
+              {
+                "group": "Campaigns",
+                "pages": [
+                  "customers/marketing",
+                  "customers/newsletter-forms",
+                  "customers/campaigns",
+                  "customers/campaign-audience-filters",
+                  "customers/campaign-results",
+                  "customers/campaign-examples"
+                ]
+              }
             ]
           },
           {
@@ -127,24 +132,6 @@
               "pricing/membership-dashboard",
               "pricing/membership-notifications",
               "pricing/membership-migration"
-            ]
-          },
-          {
-            "group": "Pricing and promotions",
-            "pages": [
-              "pricing/activity-passes",
-              "pricing/gift-cards",
-              {
-                "group": "Discount codes",
-                "pages": [
-                  "pricing/discount-codes",
-                  "pricing/discount-code-types",
-                  "pricing/discount-limits",
-                  "pricing/discount-stacking",
-                  "pricing/discount-per-item",
-                  "pricing/discount-code-examples"
-                ]
-              }
             ]
           },
           {
@@ -166,7 +153,25 @@
               "payments/taxes",
               "payments/instant-refund-reserve",
               "payments/donations",
-              "payments/charity-donations"
+              "payments/charity-donations",
+              {
+                "group": "Discount codes",
+                "pages": [
+                  "pricing/discount-codes",
+                  "pricing/discount-code-types",
+                  "pricing/discount-limits",
+                  "pricing/discount-stacking",
+                  "pricing/discount-per-item",
+                  "pricing/discount-code-examples"
+                ]
+              },
+              {
+                "group": "Gift cards and passes",
+                "pages": [
+                  "pricing/gift-cards",
+                  "pricing/activity-passes"
+                ]
+              }
             ]
           },
           {
