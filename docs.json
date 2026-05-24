@@ -23,11 +23,12 @@
               "getting-started/overview",
               "getting-started/setup-checklist",
               "getting-started/glossary",
-              "getting-started/system-requirements"
+              "getting-started/system-requirements",
+              "help/common-tasks"
             ]
           },
           {
-            "group": "Onboarding and setup",
+            "group": "Account setup",
             "pages": [
               "getting-started/account-settings",
               "getting-started/branding",
@@ -49,15 +50,7 @@
             ]
           },
           {
-            "group": "Day-to-day with Sailia",
-            "pages": [
-              "getting-started/admin-dashboard",
-              "getting-started/calendar-view",
-              "help/common-tasks"
-            ]
-          },
-          {
-            "group": "Products",
+            "group": "Activities and sessions",
             "pages": [
               "activities/activities",
               "activities/courses-vs-hire",
@@ -71,8 +64,10 @@
             ]
           },
           {
-            "group": "Booking and client management",
+            "group": "Taking bookings",
             "pages": [
+              "getting-started/admin-dashboard",
+              "getting-started/calendar-view",
               "activities/online-bookings",
               "activities/book-in-person",
               "activities/managing-bookings",
@@ -93,34 +88,29 @@
             ]
           },
           {
-            "group": "Communications",
+            "group": "Automated emails",
             "pages": [
-              {
-                "group": "Automated emails",
-                "pages": [
-                  "customers/notifications",
-                  "customers/email-templates",
-                  "customers/booking-confirmation-emails",
-                  "customers/pre-arrival-reminders",
-                  "customers/follow-up-emails",
-                  "customers/session-groups"
-                ]
-              },
-              {
-                "group": "Campaigns",
-                "pages": [
-                  "customers/marketing",
-                  "customers/newsletter-forms",
-                  "customers/campaigns",
-                  "customers/campaign-audience-filters",
-                  "customers/campaign-results",
-                  "customers/campaign-examples"
-                ]
-              }
+              "customers/notifications",
+              "customers/email-templates",
+              "customers/booking-confirmation-emails",
+              "customers/pre-arrival-reminders",
+              "customers/follow-up-emails",
+              "customers/session-groups"
             ]
           },
           {
-            "group": "Memberships",
+            "group": "Campaigns and marketing",
+            "pages": [
+              "customers/marketing",
+              "customers/newsletter-forms",
+              "customers/campaigns",
+              "customers/campaign-audience-filters",
+              "customers/campaign-results",
+              "customers/campaign-examples"
+            ]
+          },
+          {
+            "group": "Memberships and passes",
             "pages": [
               "pricing/memberships",
               "pricing/memberships-vs-plans",
@@ -131,7 +121,20 @@
               "pricing/manage-subscription",
               "pricing/membership-dashboard",
               "pricing/membership-notifications",
-              "pricing/membership-migration"
+              "pricing/membership-migration",
+              "pricing/activity-passes",
+              "pricing/gift-cards"
+            ]
+          },
+          {
+            "group": "Discount codes",
+            "pages": [
+              "pricing/discount-codes",
+              "pricing/discount-code-types",
+              "pricing/discount-limits",
+              "pricing/discount-stacking",
+              "pricing/discount-per-item",
+              "pricing/discount-code-examples"
             ]
           },
           {
@@ -153,25 +156,7 @@
               "payments/taxes",
               "payments/instant-refund-reserve",
               "payments/donations",
-              "payments/charity-donations",
-              {
-                "group": "Discount codes",
-                "pages": [
-                  "pricing/discount-codes",
-                  "pricing/discount-code-types",
-                  "pricing/discount-limits",
-                  "pricing/discount-stacking",
-                  "pricing/discount-per-item",
-                  "pricing/discount-code-examples"
-                ]
-              },
-              {
-                "group": "Gift cards and passes",
-                "pages": [
-                  "pricing/gift-cards",
-                  "pricing/activity-passes"
-                ]
-              }
+              "payments/charity-donations"
             ]
           },
           {
@@ -187,7 +172,12 @@
             "pages": [
               "staff/management",
               "staff/availability",
-              "staff/permissions",
+              {
+                "group": "Permissions",
+                "pages": [
+                  "staff/permissions"
+                ]
+              },
               {
                 "group": "Qualifications",
                 "pages": [
@@ -205,7 +195,7 @@
             ]
           },
           {
-            "group": "Automation and integrations",
+            "group": "Automations and integrations",
             "pages": [
               "integrations/workflows",
               "integrations/workflow-triggers",
