@@ -22,8 +22,8 @@
               "index",
               "getting-started/overview",
               "getting-started/setup-checklist",
-              "getting-started/glossary",
               "getting-started/system-requirements",
+              "getting-started/glossary",
               "help/common-tasks"
             ]
           },
@@ -78,7 +78,18 @@
             ]
           },
           {
-            "group": "Customers",
+            "group": "Point of sale and shop",
+            "pages": [
+              "point-of-sale/overview",
+              "point-of-sale/setup",
+              "point-of-sale/shop-products",
+              "point-of-sale/product-variants",
+              "point-of-sale/custom-pricing",
+              "point-of-sale/card-readers"
+            ]
+          },
+          {
+            "group": "Clients and accounts",
             "pages": [
               "customers/overview",
               "customers/customer-accounts",
@@ -138,17 +149,6 @@
             ]
           },
           {
-            "group": "Point of sale and shop",
-            "pages": [
-              "point-of-sale/overview",
-              "point-of-sale/setup",
-              "point-of-sale/shop-products",
-              "point-of-sale/product-variants",
-              "point-of-sale/custom-pricing",
-              "point-of-sale/card-readers"
-            ]
-          },
-          {
             "group": "Payments",
             "pages": [
               "payments/stripe",
@@ -168,16 +168,11 @@
             ]
           },
           {
-            "group": "Staff and operations",
+            "group": "Staff",
             "pages": [
               "staff/management",
               "staff/availability",
-              {
-                "group": "Permissions",
-                "pages": [
-                  "staff/permissions"
-                ]
-              },
+              "staff/permissions",
               {
                 "group": "Qualifications",
                 "pages": [
@@ -195,10 +190,15 @@
             ]
           },
           {
-            "group": "Automations and integrations",
+            "group": "Automations",
             "pages": [
               "integrations/workflows",
-              "integrations/workflow-triggers",
+              "integrations/workflow-triggers"
+            ]
+          },
+          {
+            "group": "Integrations",
+            "pages": [
               "integrations/accounting-sync",
               {
                 "group": "OTAs",
