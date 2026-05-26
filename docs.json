@@ -22,8 +22,8 @@
               "index",
               "getting-started/overview",
               "getting-started/setup-checklist",
-              "getting-started/system-requirements",
               "getting-started/glossary",
+              "getting-started/system-requirements",
               "help/common-tasks"
             ]
           },
@@ -64,7 +64,7 @@
             ]
           },
           {
-            "group": "Taking bookings",
+            "group": "Bookings",
             "pages": [
               "getting-started/admin-dashboard",
               "getting-started/calendar-view",
@@ -75,6 +75,38 @@
               "activities/waitlists",
               "activities/cancellation-policies",
               "activities/cancellations-and-refunds"
+            ]
+          },
+          {
+            "group": "Clients and accounts",
+            "pages": [
+              "customers/overview",
+              "customers/customer-accounts",
+              "customers/family-accounts",
+              "customers/waivers",
+              "customers/file-uploads"
+            ]
+          },
+          {
+            "group": "Staff",
+            "pages": [
+              "staff/management",
+              "staff/availability",
+              "staff/permissions",
+              {
+                "group": "Qualifications",
+                "pages": [
+                  "staff/qualifications",
+                  "staff/recording-qualifications"
+                ]
+              },
+              {
+                "group": "Timesheets",
+                "pages": [
+                  "staff/auto-timesheets",
+                  "staff/timesheet-invoices"
+                ]
+              }
             ]
           },
           {
@@ -89,35 +121,14 @@
             ]
           },
           {
-            "group": "Clients and accounts",
+            "group": "Payments",
             "pages": [
-              "customers/overview",
-              "customers/customer-accounts",
-              "customers/family-accounts",
-              "customers/waivers",
-              "customers/file-uploads"
-            ]
-          },
-          {
-            "group": "Automated emails",
-            "pages": [
-              "customers/notifications",
-              "customers/email-templates",
-              "customers/booking-confirmation-emails",
-              "customers/pre-arrival-reminders",
-              "customers/follow-up-emails",
-              "customers/session-groups"
-            ]
-          },
-          {
-            "group": "Campaigns and marketing",
-            "pages": [
-              "customers/marketing",
-              "customers/newsletter-forms",
-              "customers/campaigns",
-              "customers/campaign-audience-filters",
-              "customers/campaign-results",
-              "customers/campaign-examples"
+              "payments/stripe",
+              "payments/instalments",
+              "payments/taxes",
+              "payments/instant-refund-reserve",
+              "payments/donations",
+              "payments/charity-donations"
             ]
           },
           {
@@ -149,14 +160,32 @@
             ]
           },
           {
-            "group": "Payments",
+            "group": "Automated emails",
             "pages": [
-              "payments/stripe",
-              "payments/instalments",
-              "payments/taxes",
-              "payments/instant-refund-reserve",
-              "payments/donations",
-              "payments/charity-donations"
+              "customers/notifications",
+              "customers/email-templates",
+              "customers/booking-confirmation-emails",
+              "customers/pre-arrival-reminders",
+              "customers/follow-up-emails",
+              "customers/session-groups"
+            ]
+          },
+          {
+            "group": "Campaigns and marketing",
+            "pages": [
+              "customers/marketing",
+              "customers/newsletter-forms",
+              "customers/campaigns",
+              "customers/campaign-audience-filters",
+              "customers/campaign-results",
+              "customers/campaign-examples"
+            ]
+          },
+          {
+            "group": "Automations",
+            "pages": [
+              "integrations/workflows",
+              "integrations/workflow-triggers"
             ]
           },
           {
@@ -165,35 +194,6 @@
               "payments/finance-dashboard",
               "payments/payouts-dashboard",
               "payments/reporting"
-            ]
-          },
-          {
-            "group": "Staff",
-            "pages": [
-              "staff/management",
-              "staff/availability",
-              "staff/permissions",
-              {
-                "group": "Qualifications",
-                "pages": [
-                  "staff/qualifications",
-                  "staff/recording-qualifications"
-                ]
-              },
-              {
-                "group": "Timesheets",
-                "pages": [
-                  "staff/auto-timesheets",
-                  "staff/timesheet-invoices"
-                ]
-              }
-            ]
-          },
-          {
-            "group": "Automations",
-            "pages": [
-              "integrations/workflows",
-              "integrations/workflow-triggers"
             ]
           },
           {
