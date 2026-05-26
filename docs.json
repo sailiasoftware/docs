@@ -200,6 +200,7 @@
             "group": "Integrations",
             "pages": [
               "integrations/accounting-sync",
+              "integrations/cloudbeds",
               {
                 "group": "OTAs",
                 "pages": [

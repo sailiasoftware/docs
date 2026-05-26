@@ -1,0 +1,131 @@
+---
+title: Cloudbeds accommodation
+description: Connect Cloudbeds to sell rooms alongside activities, with availability, taxes, and reservations synced to Sailia.
+keywords: ['Cloudbeds', 'accommodation', 'hotel', 'rooms', 'reservations', 'lodging', 'PMS']
+---
+
+The Cloudbeds integration links your Sailia account to a [Cloudbeds](https://www.cloudbeds.com/) property so you can sell accommodation through your booking page and point of sale. Rooms, rates, taxes, and addons are pulled live from Cloudbeds, and confirmed stays are written back as reservations on the Cloudbeds calendar.
+
+Use this integration if you run a property in Cloudbeds and want guests to book a room and your activities in the same basket — or if your front desk needs to take room bookings from the Sailia POS.
+
+## What syncs between Sailia and Cloudbeds
+
+| Data | Direction | Notes |
+| --- | --- | --- |
+| Property details | Cloudbeds → Sailia | Name, currency, check-in and check-out times, property type |
+| Room availability and rates | Cloudbeds → Sailia | Pulled live whenever a guest searches dates |
+| Taxes and fees | Cloudbeds → Sailia | Inclusive or exclusive, percentage or fixed |
+| Room addons | Cloudbeds → Sailia | Offered during the accommodation step |
+| Reservations | Sailia → Cloudbeds | Created on payment, including guest, dates, and addons |
+| Refunds and cancellations | Sailia → Cloudbeds | Reservation status updated when you refund in Sailia |
+
+## Prerequisites
+
+- A Cloudbeds account with admin access to the property you want to connect.
+- Your Cloudbeds property and your Sailia account must use the **same currency**.
+- The **third-party payment method** must be enabled on the Cloudbeds property — Sailia uses it to record that payment was collected outside of Cloudbeds.
+
+If either of the last two is missing, the integration connects but stays in a **pending** state and rooms are not bookable until you resolve the warning shown in settings.
+
+## Connect Cloudbeds
+
+<Steps>
+  <Step title="Open integration settings">
+    Go to **Settings → Integrations** and select **Cloudbeds**.
+  </Step>
+
+  <Step title="Authorize Sailia">
+    Select **Connect Cloudbeds**. A Cloudbeds window opens for you to sign in and authorize Sailia to access the property. Once authorized, the window closes automatically and the connection status switches to **Connected**.
+  </Step>
+
+  <Step title="Review property details">
+    Sailia automatically pulls your property name, currency, check-in and check-out times, and any taxes or fees. Open **Taxes & Fees** or **Property Details** to confirm everything looks right.
+
+    <Note>
+      Taxes and fees are managed in Cloudbeds — use the link in the Taxes & Fees popup to edit them. After making changes in Cloudbeds, return to Sailia and select **Sync from Cloudbeds** to refresh.
+    </Note>
+  </Step>
+
+  <Step title="Assign instalment plans (optional)">
+    Under **Instalment Plan**, choose one or more [instalment plans](/payments/instalments) to offer when guests book a room. Guests then pick a payment schedule at checkout. Leave this empty if you want guests to pay in full.
+  </Step>
+</Steps>
+
+## Sell accommodation online
+
+Once connected, an **Accommodation** step is available in your [booking page](/getting-started/booking-page). Guests:
+
+1. Pick check-in and check-out dates, plus the number of adults and children.
+2. Browse rooms returned live from Cloudbeds, with prices that include any synced taxes and fees.
+3. Add optional Cloudbeds room addons.
+4. Pay in full or on an assigned instalment plan.
+
+When payment succeeds, Sailia creates the reservation in Cloudbeds and emails the guest a confirmation. The reservation appears on your Cloudbeds calendar and in the Sailia [bookings dashboard](/activities/managing-bookings).
+
+## Sell accommodation in the POS
+
+To take room bookings from the front desk:
+
+<Steps>
+  <Step title="Add an Accommodation tile">
+    In the POS grid editor, add a new tile and pick **Accommodation** as the category. Give it a short name (for example, *Stay with us*) and an image.
+
+    If Cloudbeds is not yet connected, Sailia prompts you to set it up first.
+  </Step>
+
+  <Step title="Take a booking">
+    Tap the Accommodation tile, choose a customer (or create one), pick dates and a room, then add it to the order like any other product. Payment is taken through your normal POS flow.
+  </Step>
+</Steps>
+
+## Refunds and cancellations
+
+Refund a Cloudbeds booking the same way you refund any other booking — from the booking's overview page in Sailia. Sailia updates the reservation status in Cloudbeds and releases the room back to availability.
+
+<Warning>
+  Refunds initiated **inside Cloudbeds** are not reflected in Sailia. Always refund from Sailia so payment, accounting, and reservation status stay aligned.
+</Warning>
+
+## Sync from Cloudbeds
+
+If you change taxes, fees, check-in times, or property details in Cloudbeds, the change is not automatically reflected in Sailia. Open **Settings → Integrations → Cloudbeds** and select **Sync from Cloudbeds** to refresh.
+
+## Disconnect Cloudbeds
+
+To disconnect, open the Cloudbeds settings page, select the actions menu, and choose **Disconnect**. This revokes the connection on both sides. Existing reservations in Cloudbeds are not affected, but new Sailia bookings can no longer reach the property until you reconnect.
+
+## Troubleshooting
+
+<AccordionGroup>
+  <Accordion title="Integration shows as pending">
+    Sailia connected to Cloudbeds but cannot take bookings until two conditions are met:
+
+    - Your Sailia and Cloudbeds currencies match.
+    - The third-party payment method is enabled in Cloudbeds.
+
+    The settings page lists which of these is missing. Update the Cloudbeds property, then select **Sync from Cloudbeds**.
+  </Accordion>
+
+  <Accordion title="Rooms don't appear at checkout">
+    Confirm the connection is **Connected** (not pending) and that the property has bookable rates for the dates the guest is searching. Live availability comes directly from Cloudbeds, so a date with no Cloudbeds inventory shows no rooms.
+  </Accordion>
+
+  <Accordion title="Tax totals look wrong">
+    Taxes are pulled from Cloudbeds and displayed as either inclusive (already in the room price) or exclusive (added on top). If a tax was added or changed in Cloudbeds after you connected, select **Sync from Cloudbeds** to refresh.
+  </Accordion>
+
+  <Accordion title="Reservation didn't appear in Cloudbeds">
+    Check the booking in the Sailia [bookings dashboard](/activities/managing-bookings). If payment succeeded but the reservation is missing in Cloudbeds, the Cloudbeds API may have been temporarily unavailable — Sailia retries automatically. Contact support if it persists.
+  </Accordion>
+</AccordionGroup>
+
+## Related guides
+
+<Columns cols={2}>
+  <Card title="Booking page" icon="globe" href="/getting-started/booking-page">
+    Add the accommodation step to your booking page.
+  </Card>
+  <Card title="Point of sale" icon="cash-register" href="/point-of-sale/overview">
+    Take room bookings from the front desk.
+  </Card>
+</Columns>
