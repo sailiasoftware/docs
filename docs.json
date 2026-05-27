@@ -22,13 +22,13 @@
               "index",
               "getting-started/overview",
               "getting-started/setup-checklist",
-              "getting-started/glossary",
               "getting-started/system-requirements",
+              "getting-started/glossary",
               "help/common-tasks"
             ]
           },
           {
-            "group": "Account setup",
+            "group": "Onboarding",
             "pages": [
               "getting-started/account-settings",
               "getting-started/branding",
@@ -64,7 +64,7 @@
             ]
           },
           {
-            "group": "Bookings",
+            "group": "Bookings and client management",
             "pages": [
               "getting-started/admin-dashboard",
               "getting-started/calendar-view",
@@ -88,11 +88,16 @@
             ]
           },
           {
-            "group": "Staff",
+            "group": "Staffing",
             "pages": [
               "staff/management",
               "staff/availability",
-              "staff/permissions",
+              {
+                "group": "Permissions",
+                "pages": [
+                  "staff/permissions"
+                ]
+              },
               {
                 "group": "Qualifications",
                 "pages": [
@@ -110,7 +115,68 @@
             ]
           },
           {
-            "group": "Point of sale and shop",
+            "group": "Communications",
+            "pages": [
+              "customers/notifications",
+              "customers/email-templates",
+              "customers/booking-confirmation-emails",
+              "customers/pre-arrival-reminders",
+              "customers/follow-up-emails",
+              "customers/session-groups",
+              {
+                "group": "Automations",
+                "pages": [
+                  "integrations/workflows",
+                  "integrations/workflow-triggers"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Campaigns",
+            "pages": [
+              "customers/marketing",
+              "customers/campaigns",
+              "customers/newsletter-forms",
+              {
+                "group": "Deep dive",
+                "pages": [
+                  "customers/campaign-audience-filters",
+                  "customers/campaign-results"
+                ]
+              },
+              {
+                "group": "Examples",
+                "pages": [
+                  "customers/campaign-examples"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Memberships",
+            "pages": [
+              "pricing/memberships",
+              "pricing/memberships-vs-plans",
+              "pricing/membership-benefits",
+              "pricing/membership-addons",
+              "pricing/create-membership",
+              "pricing/create-plan",
+              "pricing/manage-subscription",
+              "pricing/membership-dashboard",
+              "pricing/membership-notifications",
+              "pricing/membership-migration"
+            ]
+          },
+          {
+            "group": "Passes and gift cards",
+            "pages": [
+              "pricing/activity-passes",
+              "pricing/gift-cards"
+            ]
+          },
+          {
+            "group": "Point of sale",
             "pages": [
               "point-of-sale/overview",
               "point-of-sale/setup",
@@ -132,64 +198,28 @@
             ]
           },
           {
-            "group": "Memberships and passes",
-            "pages": [
-              "pricing/memberships",
-              "pricing/memberships-vs-plans",
-              "pricing/membership-benefits",
-              "pricing/membership-addons",
-              "pricing/create-membership",
-              "pricing/create-plan",
-              "pricing/manage-subscription",
-              "pricing/membership-dashboard",
-              "pricing/membership-notifications",
-              "pricing/membership-migration",
-              "pricing/activity-passes",
-              "pricing/gift-cards"
-            ]
-          },
-          {
             "group": "Discount codes",
             "pages": [
               "pricing/discount-codes",
-              "pricing/discount-code-types",
-              "pricing/discount-limits",
-              "pricing/discount-stacking",
-              "pricing/discount-per-item",
-              "pricing/discount-code-examples"
+              {
+                "group": "Deep dive",
+                "pages": [
+                  "pricing/discount-code-types",
+                  "pricing/discount-limits",
+                  "pricing/discount-stacking",
+                  "pricing/discount-per-item"
+                ]
+              },
+              {
+                "group": "Examples",
+                "pages": [
+                  "pricing/discount-code-examples"
+                ]
+              }
             ]
           },
           {
-            "group": "Automated emails",
-            "pages": [
-              "customers/notifications",
-              "customers/email-templates",
-              "customers/booking-confirmation-emails",
-              "customers/pre-arrival-reminders",
-              "customers/follow-up-emails",
-              "customers/session-groups"
-            ]
-          },
-          {
-            "group": "Campaigns and marketing",
-            "pages": [
-              "customers/marketing",
-              "customers/newsletter-forms",
-              "customers/campaigns",
-              "customers/campaign-audience-filters",
-              "customers/campaign-results",
-              "customers/campaign-examples"
-            ]
-          },
-          {
-            "group": "Automations",
-            "pages": [
-              "integrations/workflows",
-              "integrations/workflow-triggers"
-            ]
-          },
-          {
-            "group": "Reporting and analytics",
+            "group": "Reporting and insight",
             "pages": [
               "payments/finance-dashboard",
               "payments/payouts-dashboard",
